@@ -44,9 +44,10 @@
           <p>When you use the cloud-save feature, Cauldrix automatically backs up your progress using Apple iCloud (CloudKit) on iOS or your Google Play Games profile (Saved Games) on Android, if the relevant service is available and you are signed in. The backup includes your level and tower progress, balances, inventory, any unfinished puzzle and hashed purchase delivery records. Cauldrix uses this information to prevent duplicate rewards and restore progress on the same platform and account. Can Can Studio does not receive a copy of this save. You can play without creating a Cauldrix account.</p>
         </section>
         <section class="card">
-          <h2>Advertising with Google AdMob</h2>
-          <p>Cauldrix integrates Google Mobile Ads for ads between levels and optional reward videos. The current build requests non-personalized test ads. The SDK may process IP addresses, approximate location inferred from IP, device identifiers, ad or app interactions and diagnostics to serve and measure ads and prevent abuse. Available identifiers depend on your platform and permissions. You can manage advertising and privacy options in your device settings.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Advertising with Google AdMob and Unity Ads</h2>
+          <p>Cauldrix uses Google AdMob and Unity Ads for ads between levels and optional rewarded videos. On iOS, the game tries Unity Ads first and uses AdMob if an ad is unavailable. On Android, the game tries AdMob first and uses Unity Ads if an ad is unavailable. Cauldrix requests non-personalized ads.</p>
+          <p>The advertising SDKs may process IP addresses, approximate location inferred from IP, device identifiers, ad or app interactions and diagnostics to serve and measure ads and prevent abuse. Available identifiers depend on your platform and permissions. You can manage advertising and privacy options in your device settings. When available, you can also manage ad privacy options in the game’s Settings.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Stores and purchases</h2>
@@ -76,9 +77,10 @@
           <p>Bulut kaydı özelliğini kullandığında Cauldrix, ilgili hizmet kullanılabiliyorsa ve hesabın açıksa ilerlemeni iOS’ta Apple iCloud (CloudKit), Android’de Google Play Games profilin (Saved Games) ile otomatik yedekler. Yedek, seviye ve kule ilerlemesini, bakiyeleri, envanteri, yarım kalan bulmacayı ve ödülü verilmiş satın alımların özetlenmiş işlem kayıtlarını içerir. Cauldrix bu bilgileri aynı platform hesabında ilerlemeyi geri yüklemek ve ödüllerin iki kez verilmesini önlemek için kullanır. Bu kaydın bir kopyası Can Can Studio’ya gönderilmez. Cauldrix hesabı açmadan oynayabilirsin.</p>
         </section>
         <section class="card">
-          <h2>Google AdMob reklamları</h2>
-          <p>Cauldrix, seviyeler arası reklamlar ve isteğe bağlı ödüllü videolar için Google Mobile Ads kullanır. Mevcut sürüm kişiselleştirilmemiş test reklamları ister. SDK, reklam sunmak, ölçmek ve kötüye kullanımı önlemek için IP adresini, IP’den tahmin edilen yaklaşık konumu, cihaz tanımlayıcılarını, reklam veya uygulama etkileşimlerini ve tanılama bilgilerini işleyebilir. Kullanılabilen tanımlayıcılar platform ve izinlere bağlıdır. Reklam ve gizlilik seçeneklerini cihaz ayarlarından yönetebilirsin.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Google AdMob ve Unity Ads reklamları</h2>
+          <p>Cauldrix, seviyeler arası reklamlar ve isteğe bağlı ödüllü videolar için Google AdMob ve Unity Ads kullanır. Oyun iOS’ta önce Unity Ads’i, reklam gelmezse AdMob’u kullanır. Android’de önce AdMob’u, reklam gelmezse Unity Ads’i kullanır. Cauldrix kişiselleştirilmemiş reklam ister.</p>
+          <p>Reklam SDK’ları, reklam sunmak, ölçmek ve kötüye kullanımı önlemek için IP adresini, IP’den tahmin edilen yaklaşık konumu, cihaz tanımlayıcılarını, reklam veya uygulama etkileşimlerini ve tanılama bilgilerini işleyebilir. Kullanılabilen tanımlayıcılar platform ve izinlere bağlıdır. Reklam ve gizlilik seçeneklerini cihaz ayarlarından yönetebilirsin. Reklam gizliliği seçenekleri sunulduğunda bunlara oyunun Ayarlar menüsünden de ulaşabilirsin.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Mağazalar ve satın alımlar</h2>
@@ -108,9 +110,10 @@
           <p>Wenn du die Cloud-Speicherfunktion nutzt, sichert Cauldrix deinen Fortschritt automatisch über Apple iCloud (CloudKit) auf iOS oder dein Google Play Games-Profil (Saved Games) auf Android, sofern der jeweilige Dienst verfügbar und dein Konto angemeldet ist. Die Sicherung enthält Level- und Turmfortschritt, Guthaben, Inventar, ein begonnenes Rätsel sowie Hashes der bereits gutgeschriebenen Kauftransaktionen. Cauldrix verwendet diese Daten, um doppelte Gutschriften zu verhindern und den Spielstand auf derselben Plattform mit demselben Konto wiederherzustellen. Can Can Studio erhält keine Kopie dieses Spielstands. Du kannst ohne Cauldrix-Konto spielen.</p>
         </section>
         <section class="card">
-          <h2>Werbung mit Google AdMob</h2>
-          <p>Cauldrix nutzt Google Mobile Ads für Werbung zwischen Leveln und freiwillige Belohnungsvideos. Die aktuelle Version fordert nicht personalisierte Testanzeigen an. Das SDK kann IP-Adressen, daraus abgeleitete ungefähre Standorte, Gerätekennungen, Werbe- und App-Interaktionen sowie Diagnosedaten verarbeiten, um Werbung bereitzustellen, zu messen und Missbrauch zu verhindern. Verfügbare Kennungen hängen von Plattform und Berechtigungen ab. Werbe- und Datenschutzoptionen findest du in den Geräteeinstellungen.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Werbung mit Google AdMob und Unity Ads</h2>
+          <p>Cauldrix nutzt Google AdMob und Unity Ads für Werbung zwischen Leveln und freiwillige Belohnungsvideos. Auf iOS versucht das Spiel zuerst, eine Anzeige über Unity Ads zu laden. Wenn keine verfügbar ist, nutzt es AdMob. Auf Android versucht es zuerst AdMob und wechselt bei Bedarf zu Unity Ads. Cauldrix fordert nicht personalisierte Werbung an.</p>
+          <p>Die Werbe-SDKs können IP-Adressen, daraus abgeleitete ungefähre Standorte, Gerätekennungen, Werbe- und App-Interaktionen sowie Diagnosedaten verarbeiten, um Werbung bereitzustellen, zu messen und Missbrauch zu verhindern. Verfügbare Kennungen hängen von Plattform und Berechtigungen ab. Werbe- und Datenschutzoptionen findest du in den Geräteeinstellungen. Wenn verfügbar, findest du die Datenschutzoptionen für Werbung auch in den Spieleinstellungen.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Stores und Käufe</h2>
@@ -140,9 +143,10 @@
           <p>Si usas la función de guardado en la nube, Cauldrix guarda automáticamente tu progreso mediante Apple iCloud (CloudKit) en iOS o tu perfil de Google Play Games (Saved Games) en Android, siempre que el servicio esté disponible y hayas iniciado sesión. La copia incluye el progreso de los niveles y la torre, los saldos, el inventario, el puzle que hayas dejado a medias y los identificadores en forma de hash de las compras ya entregadas. Cauldrix usa estos datos para evitar recompensas duplicadas y restaurar el progreso en la misma plataforma y con la misma cuenta. Can Can Studio no recibe una copia de la partida. Puedes jugar sin crear una cuenta de Cauldrix.</p>
         </section>
         <section class="card">
-          <h2>Publicidad con Google AdMob</h2>
-          <p>Cauldrix integra Google Mobile Ads para mostrar anuncios entre niveles y vídeos opcionales con recompensa. La versión actual solicita anuncios de prueba no personalizados. El SDK puede tratar direcciones IP, ubicaciones aproximadas derivadas de la IP, identificadores del dispositivo, interacciones con anuncios o con la app y datos de diagnóstico para ofrecer y medir anuncios y prevenir abusos. Los identificadores disponibles dependen de la plataforma y de los permisos. Puedes gestionar las opciones de publicidad y privacidad en los ajustes del dispositivo.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Publicidad con Google AdMob y Unity Ads</h2>
+          <p>Cauldrix utiliza Google AdMob y Unity Ads para mostrar anuncios entre niveles y vídeos opcionales con recompensa. En iOS, el juego intenta primero cargar un anuncio con Unity Ads y recurre a AdMob si no hay ninguno disponible. En Android, prueba primero con AdMob y recurre a Unity Ads si no hay anuncios disponibles. Cauldrix solicita anuncios no personalizados.</p>
+          <p>Los SDK de publicidad pueden tratar direcciones IP, ubicaciones aproximadas derivadas de la IP, identificadores del dispositivo, interacciones con anuncios o con la app y datos de diagnóstico para ofrecer y medir anuncios y prevenir abusos. Los identificadores disponibles dependen de la plataforma y de los permisos. Puedes gestionar las opciones de publicidad y privacidad en los ajustes del dispositivo. Cuando estén disponibles, también puedes gestionar las opciones de privacidad publicitaria en los ajustes del juego.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Tiendas y compras</h2>
@@ -172,9 +176,10 @@
           <p>Si vous utilisez la sauvegarde dans le cloud, Cauldrix sauvegarde automatiquement votre progression via Apple iCloud (CloudKit) sur iOS ou votre profil Google Play Games (Saved Games) sur Android, si le service est disponible et que vous êtes connecté. La sauvegarde contient la progression dans les niveaux et la tour, les soldes, l’inventaire, un puzzle en cours et les références hachées des achats déjà crédités. Cauldrix utilise ces données pour éviter les récompenses en double et restaurer votre progression sur la même plateforme avec le même compte. Can Can Studio ne reçoit pas de copie de votre sauvegarde. Vous pouvez jouer sans créer de compte Cauldrix.</p>
         </section>
         <section class="card">
-          <h2>Publicité avec Google AdMob</h2>
-          <p>Cauldrix utilise Google Mobile Ads pour les publicités entre les niveaux et les vidéos récompensées facultatives. La version actuelle demande des publicités de test non personnalisées. Pour diffuser et mesurer les annonces et prévenir les abus, le SDK peut traiter les adresses IP, la position approximative déduite de l’IP, les identifiants de l’appareil, les interactions avec les annonces ou l’app et les diagnostics. Les identifiants disponibles varient selon la plateforme et les autorisations. Vous pouvez gérer les options de publicité et de confidentialité dans les réglages de l’appareil.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Publicité avec Google AdMob et Unity Ads</h2>
+          <p>Cauldrix utilise Google AdMob et Unity Ads pour les publicités entre les niveaux et les vidéos récompensées facultatives. Sur iOS, le jeu sollicite d’abord Unity Ads, puis AdMob si aucune publicité n’est disponible. Sur Android, il sollicite d’abord AdMob, puis Unity Ads si aucune publicité n’est disponible. Cauldrix demande des publicités non personnalisées.</p>
+          <p>Pour diffuser et mesurer les annonces et prévenir les abus, les SDK publicitaires peuvent traiter les adresses IP, la position approximative déduite de l’IP, les identifiants de l’appareil, les interactions avec les annonces ou l’app et les diagnostics. Les identifiants disponibles varient selon la plateforme et les autorisations. Vous pouvez gérer les options de publicité et de confidentialité dans les réglages de l’appareil. Lorsqu’elles sont disponibles, les options de confidentialité publicitaire figurent aussi dans les réglages du jeu.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Boutiques et achats</h2>
@@ -204,9 +209,10 @@
           <p>Ao usar o salvamento na nuvem, o Cauldrix salva seu progresso automaticamente pelo Apple iCloud (CloudKit) no iOS ou pelo seu perfil do Google Play Games (Saved Games) no Android, quando o serviço está disponível e você está conectado. O backup inclui o progresso das fases e da torre, saldos, inventário, um quebra-cabeça em andamento e os identificadores em hash das compras já entregues. O Cauldrix usa esses dados para evitar recompensas duplicadas e restaurar o progresso na mesma plataforma com a mesma conta. O Can Can Studio não recebe uma cópia desse salvamento. Você pode jogar sem criar uma conta do Cauldrix.</p>
         </section>
         <section class="card">
-          <h2>Publicidade com Google AdMob</h2>
-          <p>Cauldrix usa o Google Mobile Ads para anúncios entre fases e vídeos premiados opcionais. A versão atual solicita anúncios de teste não personalizados. O SDK pode tratar endereços IP, localização aproximada inferida do IP, identificadores de dispositivos, interações com anúncios ou com o aplicativo e dados de diagnóstico para veicular e medir anúncios e evitar abusos. Os identificadores disponíveis dependem da plataforma e das permissões. As configurações de publicidade e privacidade podem ser gerenciadas no dispositivo.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Publicidade com Google AdMob e Unity Ads</h2>
+          <p>Cauldrix usa o Google AdMob e o Unity Ads para exibir anúncios entre fases e vídeos premiados opcionais. No iOS, o jogo tenta primeiro o Unity Ads e recorre ao AdMob se não houver anúncio disponível. No Android, o jogo tenta primeiro o AdMob e recorre ao Unity Ads se não houver anúncio disponível. Cauldrix solicita anúncios não personalizados.</p>
+          <p>Os SDKs de publicidade podem tratar endereços IP, localização aproximada inferida do IP, identificadores de dispositivos, interações com anúncios ou com o aplicativo e dados de diagnóstico para veicular e medir anúncios e evitar abusos. Os identificadores disponíveis dependem da plataforma e das permissões. As configurações de publicidade e privacidade podem ser gerenciadas no dispositivo. Quando disponíveis, as opções de privacidade de anúncios também podem ser gerenciadas nas configurações do jogo.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Lojas e compras</h2>
@@ -236,9 +242,10 @@
           <p>Если вы пользуетесь облачными сохранениями, Cauldrix автоматически сохраняет прогресс через Apple iCloud (CloudKit) на iOS или ваш профиль Google Play Games (Saved Games) на Android, когда сервис доступен и выполнен вход в аккаунт. Копия включает прогресс уровней и башни, остатки игровой валюты, инвентарь, незавершённую головоломку и хеши операций по уже полученным покупкам. Cauldrix использует эти данные, чтобы избежать повторной выдачи наград и восстановить прогресс на той же платформе с тем же аккаунтом. Can Can Studio не получает копию сохранения. Для игры не нужно создавать аккаунт Cauldrix.</p>
         </section>
         <section class="card">
-          <h2>Реклама Google AdMob</h2>
-          <p>Cauldrix использует Google Mobile Ads для рекламы между уровнями и необязательных видео с наградами. Текущая версия запрашивает неперсонализированную тестовую рекламу. Для показа и оценки рекламы, а также предотвращения злоупотреблений SDK может обрабатывать IP-адрес, приблизительное местоположение по IP, идентификаторы устройств, взаимодействия с приложением и рекламой и диагностические данные. Доступность идентификаторов зависит от платформы и разрешений. Рекламные настройки и параметры конфиденциальности можно изменить на устройстве.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Реклама Google AdMob и Unity Ads</h2>
+          <p>Cauldrix использует Google AdMob и Unity Ads для показа рекламы между уровнями и необязательных видео с наградами. На iOS игра сначала запрашивает рекламу у Unity Ads и обращается к AdMob, если реклама недоступна. На Android игра сначала обращается к AdMob, а при отсутствии рекламы — к Unity Ads. Cauldrix запрашивает неперсонализированную рекламу.</p>
+          <p>Для показа и оценки рекламы, а также предотвращения злоупотреблений рекламные SDK могут обрабатывать IP-адрес, приблизительное местоположение по IP, идентификаторы устройств, взаимодействия с приложением и рекламой и диагностические данные. Доступность идентификаторов зависит от платформы и разрешений. Рекламные настройки и параметры конфиденциальности можно изменить на устройстве. Если параметры конфиденциальности рекламы доступны, их также можно изменить в настройках игры.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Магазины и покупки</h2>
@@ -268,9 +275,10 @@
           <p>Se usi il salvataggio nel cloud, Cauldrix salva automaticamente i progressi tramite Apple iCloud (CloudKit) su iOS o il tuo profilo Google Play Games (Saved Games) su Android, se il servizio è disponibile e hai effettuato l’accesso. La copia contiene i progressi dei livelli e della torre, i saldi, l’inventario, il rompicapo in corso e gli identificativi in forma di hash degli acquisti già erogati. Cauldrix usa questi dati per evitare ricompense duplicate e ripristinare i progressi sulla stessa piattaforma con lo stesso account. Can Can Studio non riceve una copia del salvataggio. Puoi giocare senza creare un account Cauldrix.</p>
         </section>
         <section class="card">
-          <h2>Pubblicità con Google AdMob</h2>
-          <p>Cauldrix usa Google Mobile Ads per gli annunci tra i livelli e i video facoltativi con ricompensa. La versione attuale richiede annunci di prova non personalizzati. Per erogare e misurare gli annunci e prevenire gli abusi, l’SDK può trattare indirizzi IP, posizione approssimativa ricavata dall’IP, identificativi del dispositivo, interazioni con gli annunci o con l’app e dati diagnostici. Gli identificativi disponibili dipendono dalla piattaforma e dalle autorizzazioni. Puoi gestire le opzioni pubblicitarie e di privacy nelle impostazioni del dispositivo.</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Pubblicità con Google AdMob e Unity Ads</h2>
+          <p>Cauldrix usa Google AdMob e Unity Ads per gli annunci tra i livelli e i video facoltativi con ricompensa. Su iOS il gioco prova prima Unity Ads e passa ad AdMob se non è disponibile un annuncio. Su Android prova prima AdMob e passa a Unity Ads se non è disponibile un annuncio. Cauldrix richiede annunci non personalizzati.</p>
+          <p>Per erogare e misurare gli annunci e prevenire gli abusi, gli SDK pubblicitari possono trattare indirizzi IP, posizione approssimativa ricavata dall’IP, identificativi del dispositivo, interazioni con gli annunci o con l’app e dati diagnostici. Gli identificativi disponibili dipendono dalla piattaforma e dalle autorizzazioni. Puoi gestire le opzioni pubblicitarie e di privacy nelle impostazioni del dispositivo. Quando disponibili, le opzioni sulla privacy degli annunci si possono gestire anche nelle impostazioni del gioco.</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>Negozio e acquisti</h2>
@@ -300,9 +308,10 @@
           <p>クラウド保存機能を利用すると、サービスが利用可能でサインインしている場合、iOSではApple iCloud（CloudKit）、AndroidではGoogle Play Gamesのプロフィール（Saved Games）を使って進行状況を自動的にバックアップします。バックアップにはレベルと塔の進行状況、残高、所持アイテム、途中のパズル、付与済みの購入のハッシュ化した取引識別子が含まれます。Cauldrixはこれらのデータを、報酬の二重付与の防止と、同じプラットフォームとアカウントでの進行状況の復元に使用します。Can Can Studioはこの保存データのコピーを受け取りません。Cauldrixのアカウントを作成せずにプレイできます。</p>
         </section>
         <section class="card">
-          <h2>Google AdMobによる広告</h2>
-          <p>Cauldrixでは、レベル間の広告や任意の報酬付き動画にGoogle Mobile Adsを使用します。現在のバージョンはパーソナライズされていないテスト広告をリクエストします。広告配信・計測・不正防止のため、SDKがIPアドレス、IPアドレスに基づくおおよその位置、端末識別子、広告やアプリの操作に関する情報、診断情報を処理する場合があります。使用可能な識別子はプラットフォームや許可設定によります。広告やプライバシーの設定は端末で変更できます。</p>
-          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li></ul>
+          <h2>Google AdMobとUnity Adsによる広告</h2>
+          <p>Cauldrixでは、レベル間の広告や任意で視聴できる報酬付き動画にGoogle AdMobとUnity Adsを使用します。iOSではUnity Adsを先に利用し、広告を取得できない場合はAdMobを利用します。AndroidではAdMobを先に利用し、広告を取得できない場合はUnity Adsを利用します。Cauldrixはパーソナライズされていない広告をリクエストします。</p>
+          <p>広告配信・計測・不正防止のため、広告SDKがIPアドレス、IPアドレスに基づくおおよその位置、端末識別子、広告やアプリの操作に関する情報、診断情報を処理する場合があります。使用可能な識別子はプラットフォームや許可設定によります。広告やプライバシーの設定は端末で変更できます。広告のプライバシー設定が利用できる場合は、ゲーム内の設定からも変更できます。</p>
+          <ul class="providers"><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></li></ul>
         </section>
         <section class="card">
           <h2>ストアと購入</h2>
