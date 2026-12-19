@@ -12,6 +12,7 @@
 * { box-sizing: border-box; }
 body {
   margin: 0;
+  overflow-wrap: anywhere;
   background: radial-gradient(ellipse at 85% 12%, #332053, transparent 46rem), var(--bg);
   color: var(--text);
   line-height: 1.65;
@@ -141,6 +142,8 @@ details p { margin: .65rem 0 .1rem; }
 .policy { max-width: 54rem; margin-inline: auto; padding-block: 2.6rem 3.5rem; }
 .back-button { display: table; margin-bottom: 1.3rem; }
 .back-button span { margin-inline-end: .25rem; }
+:dir(rtl) .back-button span { display: inline-block; transform: scaleX(-1); }
+.policy [href^="mailto:"] { direction: ltr; unicode-bidi: isolate; }
 .policy h1 { font-size: clamp(2.25rem, 5vw, 3.7rem); }
 .policy-intro { font-size: 1.08rem; }
 .policy-stack { display: grid; gap: .9rem; margin-top: 1.55rem; }
