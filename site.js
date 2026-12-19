@@ -45,13 +45,16 @@ function chooseLanguage() {
     link.textContent = active.dataset[key];
     link.setAttribute('href', '#' + section + '-' + language);
   }
+  if (url.hash === '#data-deletion') {
+    document.getElementById('data-deletion-' + language)?.scrollIntoView();
+  }
 }
 
 selector.hidden = false;
 selector.addEventListener('change', () => {
   const url = new URL(location.href);
   url.searchParams.set('lang', selector.value);
-  url.hash = '';
+  url.hash = url.hash.startsWith('#data-deletion') ? '#data-deletion' : '';
   history.replaceState(null, '', url);
   chooseLanguage();
 });
